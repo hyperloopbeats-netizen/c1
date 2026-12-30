@@ -1,0 +1,6 @@
+{
+  "name": "Forgebound Studio",
+  "description": "A multiplayer 2D cooperative platformer orchestrated by specialized AI studio agents that build levels, scale difficulty, and record replays in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
